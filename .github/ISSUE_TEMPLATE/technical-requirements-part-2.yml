@@ -1,0 +1,38 @@
+name: "Technical Requirements Part 2: vLEI Credentials"
+description: Feedback
+title: "A concise description"
+assignees:
+  - kmckenna-gleif
+body:
+  - type: markdown
+    attributes:
+      value: |
+        2025-12-19_vLEI-EGF-v4.0-Technical-Requirements-Part-2-vLEI-Credentials-2025 ToIP Annual Review_v0.1_draft.pdf
+  - type: dropdown
+    id: document
+    attributes:
+      label: Document
+      options:
+        - Technical-Requirements-Part-2-vLEI-Credentials
+      default: 0
+  - type: input
+    id: section
+    attributes:
+      label: Section Name
+      description: Section title from document
+    validations:
+      required: true
+  - type: input
+    id: row-number
+    attributes:
+      label: Row number
+      description: Row number from document
+    validations:
+      required: true
+  - type: textarea
+    id: question-comment
+    attributes:
+      label: Question/Comment
+      description: Please suggest a proposed update/edit that would resolve your question or comment.
+    validations:
+      required: true
